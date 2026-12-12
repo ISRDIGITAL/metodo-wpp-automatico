@@ -33,6 +33,7 @@ export type Database = {
           urgencia: string | null
           whatsapp: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           desafio?: string | null
